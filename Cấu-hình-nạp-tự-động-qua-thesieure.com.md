@@ -16,7 +16,7 @@ Tại phần **Tự động qua thesieure.com (chuyển tiền)**:
 1. Đăng nhập vào https://thesieure.com (click vào ghi nhớ đăng nhập)
 
 ![1](https://user-images.githubusercontent.com/56961917/171036094-d8ca9e74-25cb-4d0c-bf85-172b88c93d1b.png)
-)
+
 
 2. Chuột phải -> Inspect (Kiểm tra), tại phần **Network**
 
